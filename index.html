@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>ShopHub</span>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav-link">Beranda</a>
+                <a href="#" class="nav-link">Produk</a>
+                <a href="#" class="nav-link">Kategori</a>
+                <a href="#" class="nav-link">Kontak</a>
+            </nav>
+            <div class="header-icons">
+                <a href="#" class="icon-link"><i class="fas fa-search"></i></a>
+                <a href="#" class="icon-link"><i class="fas fa-user"></i></a>
+                <a href="#" class="icon-link"><i class="fas fa-shopping-cart"></i><span class="badge">3</span></a>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Belanja Produk Terbaik</h1>
+            <p>Koleksi lengkap dengan harga terjangkau</p>
+            <button class="btn btn-primary">Mulai Belanja</button>
+        </div>
+    </section>
+
+    <!-- Filter & Sorting -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-wrapper">
+                <select class="filter-select">
+                    <option>Semua Kategori</option>
+                    <option>Elektronik</option>
+                    <option>Fashion</option>
+                    <option>Rumah & Taman</option>
+                    <option>Olahraga</option>
+                </select>
+                <select class="filter-select">
+                    <option>Urutkan Berdasarkan</option>
+                    <option>Harga Terendah</option>
+                    <option>Harga Tertinggi</option>
+                    <option>Paling Baru</option>
+                    <option>Paling Laris</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">Produk Pilihan</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/laptop.svg" alt="Laptop">
+                        <div class="product-badge">-20%</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Laptop Gaming Pro</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(125)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 8.999.000</span>
+                            <span class="original-price">Rp 11.999.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/smartphone.svg" alt="Smartphone">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smartphone X12 Pro</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(342)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 5.499.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/headphone.svg" alt="Headphone">
+                        <div class="product-badge">Hot</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Headphone Wireless</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(89)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 1.299.000</span>
+                            <span class="original-price">Rp 1.799.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/tablet.svg" alt="Tablet">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tablet 10 Inch</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(56)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 3.999.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/camera.svg" alt="Camera">
+                        <div class="product-badge">-35%</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Kamera Digital 4K</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(234)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 6.499.000</span>
+                            <span class="original-price">Rp 9.999.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/smartwatch.svg" alt="Smartwatch">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smartwatch Pro</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(178)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 2.199.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/speaker.svg" alt="Speaker">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Speaker Bluetooth</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(145)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 799.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/charger.svg" alt="Charger">
+                        <div class="product-badge">New</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Charger Fast 65W</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(92)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 399.000</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-cart"></i> Tambah</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h2>Berlangganan Newsletter</h2>
+            <p>Dapatkan penawaran eksklusif langsung ke email Anda</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Masukkan email Anda" required>
+                <button type="submit" class="btn btn-primary">Berlangganan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Tentang Kami</h4>
+                    <p>ShopHub adalah toko online terpercaya dengan jutaan produk pilihan.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#">Beranda</a></li>
+                        <li><a href="#">Produk</a></li>
+                        <li><a href="#">Kontak</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Pengembalian Barang</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hubungi Kami</h4>
+                    <p>Email: info@shophub.com</p>
+                    <p>Telepon: +62 123 456 789</p>
+                    <p>Alamat: Jl. Merdeka No. 123, Jakarta</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
